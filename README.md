@@ -2,7 +2,7 @@
 
 为 [Iris](https://github.com/Alpenl/iris) 打造的现代玻璃质感深色主题。纯声明式主题：只有一个 `plugin.json`，不含 Wasm 代码，不执行任何插件逻辑。
 
-![预览](preview.html)
+![Aurora Glass 极光玻璃预览](preview.png)
 
 *English below.*
 
